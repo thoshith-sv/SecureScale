@@ -503,3 +503,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 - **Author**: Vachan B S
 - **Repository**: [`https://github.com/Vachanbs/securescale`](https://github.com/Vachanbs/securescale)
 # securescale
+#   S e c u r e S c a l e  
+ 
